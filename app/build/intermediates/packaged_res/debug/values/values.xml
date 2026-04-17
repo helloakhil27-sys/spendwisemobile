@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="Transaction_red">#fb7185</color>
+    <color name="accent_purple">#6c5dd3</color>
+    <color name="accent_purple_light">#a78bfa</color>
+    <color name="amber">#fbbf24</color>
+    <color name="bg_dark">#080a14</color>
+    <color name="card_bg">#13152a</color>
+    <color name="colorAccent">#6c5dd3</color>
+    <color name="colorPrimary">#6c5dd3</color>
+    <color name="colorPrimaryDark">#10132b</color>
+    <color name="cyan">#06b6d4</color>
+    <color name="ic_launcher_background">#000000</color>
+    <color name="income_green">#34d399</color>
+    <color name="nav_active">#6c5dd3</color>
+    <color name="nav_inactive">#4b5280</color>
+    <color name="surface">#10132b</color>
+    <color name="surface_2">#1a1d3a</color>
+    <color name="text_hint">#2d3055</color>
+    <color name="text_primary">#e2e8f0</color>
+    <color name="text_secondary">#4b5280</color>
+    <string name="app_name">SpendWise</string>
+    <string name="nav_budget">Budget</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_debt">Debts</string>
+    <string name="nav_savings">Savings</string>
+    <string name="nav_transactions">Transactions</string>
+    <style name="BottomNavStyle" parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="android:background">@color/surface</item>
+        <item name="itemIconTint">@color/nav_item_color</item>
+        <item name="itemTextColor">@color/nav_item_color</item>
+    </style>
+    <style name="BottomSheetStyle" parent="Widget.MaterialComponents.BottomSheet.Modal">
+        <item name="android:background">@color/surface</item>
+        <item name="shapeAppearanceOverlay">@style/RoundedBottomSheet</item>
+    </style>
+    <style name="BottomSheetTheme" parent="Theme.MaterialComponents.BottomSheetDialog">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="bottomSheetStyle">@style/BottomSheetStyle</item>
+    </style>
+    <style name="RoundedBottomSheet">
+        <item name="cornerSizeTopLeft">20dp</item>
+        <item name="cornerSizeTopRight">20dp</item>
+    </style>
+    <style name="Theme.SpendWise" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent_purple</item>
+        <item name="colorPrimaryVariant">@color/surface</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">@color/income_green</item>
+        <item name="colorOnSecondary">@android:color/white</item>
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:statusBarColor">@color/surface</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+
+        
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurface">@color/surface_2</item>
+
+        
+        <item name="bottomNavigationStyle">@style/BottomNavStyle</item>
+    </style>
+</resources>

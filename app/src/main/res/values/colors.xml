@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Backgrounds -->
+    <color name="bg_dark">#080a14</color>
+    <color name="surface">#10132b</color>
+    <color name="surface_2">#1a1d3a</color>
+    <color name="card_bg">#13152a</color>
+
+    <!-- Accents -->
+    <color name="accent_purple">#6c5dd3</color>
+    <color name="accent_purple_light">#a78bfa</color>
+    <color name="income_green">#34d399</color>
+    <color name="Transaction_red">#fb7185</color>
+    <color name="amber">#fbbf24</color>
+    <color name="cyan">#06b6d4</color>
+
+    <!-- Text -->
+    <color name="text_primary">#e2e8f0</color>
+    <color name="text_secondary">#4b5280</color>
+    <color name="text_hint">#2d3055</color>
+
+    <!-- Nav -->
+    <color name="nav_active">#6c5dd3</color>
+    <color name="nav_inactive">#4b5280</color>
+
+    <!-- System -->
+    <color name="colorPrimary">#6c5dd3</color>
+    <color name="colorPrimaryDark">#10132b</color>
+    <color name="colorAccent">#6c5dd3</color>
+</resources>

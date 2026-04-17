@@ -1,0 +1,4 @@
+#Tue Apr 14 12:07:55 IST 2026
+base.0=C\:\\Users\\hello\\Downloads\\SpendWise_Android\\SpendWiseAndroid\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeProjectDexDebugAndroidTest\\0\\classes.dex
+renamed.0=classes.dex
+path.0=0/classes.dex

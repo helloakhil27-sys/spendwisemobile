@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/accent_purple" android:state_checked="true"/>
+    <item android:color="@color/nav_inactive"/>
+    <resources>
+
+        <!-- Background -->
+        <color name="bg_dark">#0B0F2A</color>
+
+        <!-- Cards -->
+        <color name="card_bg">#111433</color>
+
+        <!-- Borders / subtle lines -->
+        <color name="border_color">#1F244D</color>
+
+        <!-- Primary text -->
+        <color name="text_primary">#FFFFFF</color>
+
+        <!-- Secondary text -->
+        <color name="text_secondary">#94A3B8</color>
+
+        <!-- Accent (main purple) -->
+        <color name="accent_purple">#6C5DD3</color>
+
+        <!-- Income (green) -->
+        <color name="income_green">#34D399</color>
+
+        <!-- Expense (red) -->
+        <color name="expense_red">#FB7185</color>
+
+    </resources>
+</selector>

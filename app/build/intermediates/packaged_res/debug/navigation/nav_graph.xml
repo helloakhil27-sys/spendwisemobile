@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+    <fragment android:id="@+id/dashboardFragment"
+        android:name="com.spendwise.ui.dashboard.DashboardFragment"
+        android:label="Dashboard"/>
+    <fragment android:id="@+id/transactionsFragment"
+        android:name="com.spendwise.ui.transactions.TransactionsFragment"
+        android:label="Transactions"/>
+    <fragment android:id="@+id/chartsFragment"
+        android:name="com.spendwise.ui.charts.ChartsFragment"
+        android:label="Charts"/>
+    <fragment android:id="@+id/debtFragment"
+        android:name="com.spendwise.ui.debt.DebtFragment"
+        android:label="Debts"/>
+    <fragment android:id="@+id/savingsFragment"
+        android:name="com.spendwise.ui.savings.SavingsFragment"
+        android:label="Savings"/>
+</navigation>

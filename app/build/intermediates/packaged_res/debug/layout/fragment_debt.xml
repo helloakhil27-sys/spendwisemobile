@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg_dark">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Debt Tracker" android:textSize="22sp" android:textStyle="bold"
+            android:textColor="@color/text_primary" android:layout_marginBottom="16dp"/>
+
+        <!-- Summary Row -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="16dp">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical"
+                android:background="@drawable/card_bg" android:padding="14dp" android:layout_marginEnd="6dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="I OWE" android:textSize="10sp" android:textColor="@color/text_secondary"/>
+                <TextView android:id="@+id/tvTotalOwe" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="Rs. 0" android:textSize="18sp"
+                    android:textStyle="bold" android:textColor="@color/Transaction_red"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical"
+                android:background="@drawable/card_bg" android:padding="14dp" android:layout_marginStart="6dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="OWED TO ME" android:textSize="10sp" android:textColor="@color/text_secondary"/>
+                <TextView android:id="@+id/tvTotalOwed" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="Rs. 0" android:textSize="18sp"
+                    android:textStyle="bold" android:textColor="@color/income_green"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Net Position -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:background="@drawable/card_bg_accent"
+            android:padding="16dp" android:layout_marginBottom="16dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="NET POSITION" android:textSize="10sp" android:textColor="@color/text_secondary"/>
+            <TextView android:id="@+id/tvDebtNet" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="Rs. 0.00" android:textSize="24sp"
+                android:textStyle="bold" android:textColor="@color/text_primary"/>
+        </LinearLayout>
+
+        <!-- Add Debt Form -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:background="@drawable/card_bg"
+            android:padding="16dp" android:layout_marginBottom="16dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Add Debt" android:textSize="15sp" android:textStyle="bold"
+                android:textColor="@color/text_primary" android:layout_marginBottom="12dp"/>
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/chipGroupDebtType" android:layout_width="match_parent"
+                android:layout_height="wrap_content" app:singleSelection="true"
+                android:layout_marginBottom="12dp">
+                <com.google.android.material.chip.Chip android:id="@+id/chipIOwe"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="I Owe" android:checked="true"
+                    style="@style/Widget.Material3.Chip.Filter"/>
+                <com.google.android.material.chip.Chip android:id="@+id/chipOwedToMe"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Owed to Me" style="@style/Widget.Material3.Chip.Filter"/>
+            </com.google.android.material.chip.ChipGroup>
+
+            <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:hint="Person / Description"
+                android:layout_marginBottom="10dp"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/etDebtName"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:hint="Amount (Rs.)"
+                android:layout_marginBottom="12dp"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/etDebtAmount"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:inputType="numberDecimal"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <Button android:id="@+id/btnAddDebt" android:layout_width="match_parent"
+                android:layout_height="48dp" android:text="Add Debt"
+                android:backgroundTint="@color/accent_purple" android:textColor="@android:color/white"/>
+        </LinearLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="All Debts" android:textSize="15sp" android:textStyle="bold"
+            android:textColor="@color/text_primary" android:layout_marginBottom="8dp"/>
+        <LinearLayout android:id="@+id/llDebts" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="vertical"/>
+    </LinearLayout>
+</ScrollView>

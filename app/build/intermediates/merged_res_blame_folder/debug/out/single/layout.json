@@ -1,0 +1,58 @@
+[
+    {
+        "merged": "C:\\Users\\hello\\.gradle\\daemon\\9.0-milestone-1\\com.spendwise.app-mergeDebugResources-44:\\layout\\item_goal_card.xml",
+        "source": "C:\\Users\\hello\\.gradle\\daemon\\9.0-milestone-1\\com.spendwise.app-main-47:\\layout\\item_goal_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\hello\\.gradle\\daemon\\9.0-milestone-1\\com.spendwise.app-mergeDebugResources-44:\\layout\\fragment_savings.xml",
+        "source": "C:\\Users\\hello\\.gradle\\daemon\\9.0-milestone-1\\com.spendwise.app-main-47:\\layout\\fragment_savings.xml"
+    },
+    {
+        "merged": "com.spendwise.app-mergeDebugResources-44:/layout/fragment_savings.xml",
+        "source": "com.spendwise.app-main-47:/layout/fragment_savings.xml"
+    },
+    {
+        "merged": "C:\\Users\\hello\\.gradle\\daemon\\9.0-milestone-1\\com.spendwise.app-mergeDebugResources-44:\\layout\\fragment_budget.xml",
+        "source": "C:\\Users\\hello\\.gradle\\daemon\\9.0-milestone-1\\com.spendwise.app-main-47:\\layout\\fragment_budget.xml"
+    },
+    {
+        "merged": "C:\\Users\\hello\\.gradle\\daemon\\9.0-milestone-1\\com.spendwise.app-mergeDebugResources-44:\\layout\\fragment_charts.xml",
+        "source": "C:\\Users\\hello\\.gradle\\daemon\\9.0-milestone-1\\com.spendwise.app-main-47:\\layout\\fragment_charts.xml"
+    },
+    {
+        "merged": "C:\\Users\\hello\\.gradle\\daemon\\9.0-milestone-1\\com.spendwise.app-mergeDebugResources-44:\\layout\\activity_splash.xml",
+        "source": "C:\\Users\\hello\\.gradle\\daemon\\9.0-milestone-1\\com.spendwise.app-main-47:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\hello\\.gradle\\daemon\\9.0-milestone-1\\com.spendwise.app-mergeDebugResources-44:\\layout\\fragment_dashboard.xml",
+        "source": "C:\\Users\\hello\\.gradle\\daemon\\9.0-milestone-1\\com.spendwise.app-main-47:\\layout\\fragment_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\hello\\.gradle\\daemon\\9.0-milestone-1\\com.spendwise.app-mergeDebugResources-44:\\layout\\item_budget_card.xml",
+        "source": "C:\\Users\\hello\\.gradle\\daemon\\9.0-milestone-1\\com.spendwise.app-main-47:\\layout\\item_budget_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\hello\\.gradle\\daemon\\9.0-milestone-1\\com.spendwise.app-mergeDebugResources-44:\\layout\\item_debt_card.xml",
+        "source": "C:\\Users\\hello\\.gradle\\daemon\\9.0-milestone-1\\com.spendwise.app-main-47:\\layout\\item_debt_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\hello\\.gradle\\daemon\\9.0-milestone-1\\com.spendwise.app-mergeDebugResources-44:\\layout\\item_transaction.xml",
+        "source": "C:\\Users\\hello\\.gradle\\daemon\\9.0-milestone-1\\com.spendwise.app-main-47:\\layout\\item_transaction.xml"
+    },
+    {
+        "merged": "C:\\Users\\hello\\.gradle\\daemon\\9.0-milestone-1\\com.spendwise.app-mergeDebugResources-44:\\layout\\fragment_transactions.xml",
+        "source": "C:\\Users\\hello\\.gradle\\daemon\\9.0-milestone-1\\com.spendwise.app-main-47:\\layout\\fragment_transactions.xml"
+    },
+    {
+        "merged": "C:\\Users\\hello\\.gradle\\daemon\\9.0-milestone-1\\com.spendwise.app-mergeDebugResources-44:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\hello\\.gradle\\daemon\\9.0-milestone-1\\com.spendwise.app-main-47:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\hello\\.gradle\\daemon\\9.0-milestone-1\\com.spendwise.app-mergeDebugResources-44:\\layout\\fragment_debt.xml",
+        "source": "C:\\Users\\hello\\.gradle\\daemon\\9.0-milestone-1\\com.spendwise.app-main-47:\\layout\\fragment_debt.xml"
+    },
+    {
+        "merged": "C:\\Users\\hello\\.gradle\\daemon\\9.0-milestone-1\\com.spendwise.app-mergeDebugResources-44:\\layout\\sheet_add_expense.xml",
+        "source": "C:\\Users\\hello\\.gradle\\daemon\\9.0-milestone-1\\com.spendwise.app-main-47:\\layout\\sheet_add_expense.xml"
+    }
+]
